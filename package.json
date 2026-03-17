@@ -1,0 +1,11 @@
+{
+  "name": "gmail-sender",
+  "version": "1.0.0",
+  "main": "api/sendMail.js",
+  "scripts": {
+    "start": "node api/sendMail.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
